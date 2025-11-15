@@ -23,7 +23,7 @@ A Makefile has been provided for easy project setup.
 - **Clone the Repository**
 
    ```bash
-   git clone https://github.com/Pythonian/fastapi_web.git
+   git clone https://github.com/poshtarvasyl5-sudo/FastAPI_web.git
    ```
 
 - Change into the cloned repository
@@ -90,8 +90,4 @@ A Makefile has been provided for easy project setup.
 
    You can run the command `make` to see all available commands.
 
-## Credits
 
-- [HNG Boilerplate](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web)
-- [FastAPI Tutorial](https://www.youtube.com/playlist?list=PLEt8Tae2spYnHy378vMlPH--87cfeh33P)
-- [API Best Practices](https://github.com/saifaustcse/api-best-practices)
